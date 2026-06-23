@@ -1,0 +1,36 @@
+# Private work/data - DO NOT UPLOAD
+manual_tokens/
+.env
+cache/
+app_user_data/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+
+# Logs
+*.log
+backend.log
+
+# Flutter
+token_unlock_app/build/
+token_unlock_app/.dart_tool/
+token_unlock_app/.flutter-plugins
+token_unlock_app/.flutter-plugins-dependencies
+token_unlock_app/.packages
+
+# Android
+token_unlock_app/android/.gradle/
+token_unlock_app/android/app/build/
+token_unlock_app/android/local.properties
+
+# IDE/System
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
